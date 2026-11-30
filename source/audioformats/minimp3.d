@@ -422,8 +422,7 @@ void L12_read_scale_info(const uint8_t *hdr, bs_t *bs, L12_scale_info *sci)
 
     for (i = 0; i < 2*sci.total_bands; i++)
     {
-        ubyte temp = ( HDR_IS_LAYER_1(hdr) ? 2 : cast(ubyte) get_bits(bs, 2) );
-        sci.scfcod[i] = sci.bitalloc[i] ? temp : 6;
+        sci.scfcod[i] = sci.bitalloc[i] ? (HDR_IS_LAYER_1(hdr) ? 2 : cast(ubyte) get_bits(bs, 2)) : 6;
     }
 
     L12_read_scalefactors(bs, sci.bitalloc.ptr, sci.scfcod.ptr, sci.total_bands*2, sci.scf.ptr);
