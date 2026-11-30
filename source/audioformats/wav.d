@@ -601,7 +601,7 @@ version(encodeWAV)
                     return;
                 }
             }
-            *err = true;
+            *err = false;
         }
 
         ~this()
