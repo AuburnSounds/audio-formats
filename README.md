@@ -4,7 +4,7 @@
 
 ## Features
 
-- ✅ Decode from WAV / QOA / MP3 / FLAC / OPUS / OGG / MOD / XM
+- ✅ Decode from WAV / QOA / FLAC / OPUS / OGG / MOD / XM / MP3 / MP2 / MP1 
 - ✅ Encode to WAV / QOA / FLAC
 - ✅ File and memory support
 - ✅ Seeking support
@@ -23,6 +23,7 @@
   `AudioFormatsException` doesn't exist anymore.
 - **BREAKING** Instead, use `.isError` and `.isValid` to check for errors.
 - **v3.1** FLAC format encoding support.
+- **v3.2** MP1 and MP2 format decoding support.
 
 ### 🔔 `audio-formats` v2
 
@@ -48,6 +49,8 @@
 |-------|------------|----------|-----------------|
 | 📀 WAV   | Yes        | Yes      | Sample          |
 | 📀 MP3   | Yes        | No       | Sample          |
+| 📀 MP2   | Yes        | No       | Sample          |
+| 📀 MP1   | Yes        | No       | Sample          |
 | 📀 FLAC  | Yes        | Yes (LGPL) | Sample        |
 | 📀 OPUS  | Yes (LGPL) | No       | Sample          |
 | 📀 OGG   | Yes        | No       | Sample          |
